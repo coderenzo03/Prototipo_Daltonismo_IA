@@ -1,0 +1,7 @@
+﻿tipo,matriz,imagenes,imagenes_deltae_positivo,imagenes_deltae_negativo,imagenes_deltae_cero,cambio_deltae_promedio,cambio_deltae_mediana_imagen,recorte_promedio_pct,recorte_maximo_pct,pares_aumentan,pares_disminuyen,pares_sin_cambio,peor_cambio_par
+protanopia,original,15,7,8,0,-0.275432,-0.016839,6.843968,20.105219,109,116,0,-13.189123
+protanopia,redistribucion_simple,15,7,8,0,-0.236458,-0.040076,5.584596,20.114057,114,111,0,-13.312659
+protanopia,redistribucion_suave,15,7,8,0,-0.168768,-0.02972,5.471745,19.984428,116,108,1,-9.26536
+deuteranopia,original,15,12,3,0,0.17323,0.126261,17.62702,42.784512,141,80,4,-2.352695
+deuteranopia,redistribucion_simple,15,11,4,0,0.102171,0.027222,5.501824,28.909512,131,89,5,-1.325948
+deuteranopia,redistribucion_suave,15,11,4,0,0.072069,0.014968,5.330303,28.909512,120,83,22,-0.709941

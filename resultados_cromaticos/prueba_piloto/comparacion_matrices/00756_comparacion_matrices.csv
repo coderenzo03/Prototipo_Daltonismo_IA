@@ -1,0 +1,7 @@
+tipo,matriz,delta_e_referencia,delta_e_corregida,cambio_delta_e,porcentaje_recorte
+protanopia,original,13.2454,13.1786,-0.0668,9.021
+protanopia,redistribucion_simple,13.2454,13.0618,-0.1836,8.9512
+protanopia,redistribucion_suave,13.2454,13.2017,-0.0437,8.8085
+deuteranopia,original,13.2379,13.0419,-0.1959,42.7845
+deuteranopia,redistribucion_simple,13.2379,13.1601,-0.0778,0.8944
+deuteranopia,redistribucion_suave,13.2379,13.1979,-0.04,0.891

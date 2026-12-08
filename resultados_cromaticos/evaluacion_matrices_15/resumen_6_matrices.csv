@@ -1,0 +1,7 @@
+﻿tipo,matriz,imagenes,pares_evaluados,delta_e_referencia_promedio,delta_e_corregida_promedio,cambio_delta_e_promedio,pares_aumentan,pares_disminuyen,pares_sin_cambio,recorte_promedio
+protanopia,original,15,225,17.916125,17.640693,-0.275432,109,116,0,6.843968
+protanopia,redistribucion_simple,15,225,17.916125,17.679667,-0.236458,114,111,0,5.584596
+protanopia,redistribucion_suave,15,225,17.916125,17.747357,-0.168768,116,108,1,5.471745
+deuteranopia,original,15,225,18.243939,18.417169,0.17323,141,80,4,17.62702
+deuteranopia,redistribucion_simple,15,225,18.243939,18.346111,0.102171,131,89,5,5.501824
+deuteranopia,redistribucion_suave,15,225,18.243939,18.316007,0.072068,120,83,22,5.330303

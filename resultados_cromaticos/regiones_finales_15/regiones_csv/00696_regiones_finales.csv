@@ -1,0 +1,7 @@
+﻿imagen,region,x,y,radio,origen_x,origen_y,modificada,media_r,media_g,media_b,mediana_r,mediana_g,mediana_b,desv_rgb_promedio,deltae_interno_medio,estado,validacion_visual,observaciones
+00696.png,R1,443,65,3,443,65,0,61.5714,86.7143,109.5102,62.0,88.0,110.0,2.6707,1.3258,CUMPLE,SIN_CAMBIO,
+00696.png,R2,56,32,3,56,32,0,108.2857,133.449,81.9796,107.0,133.0,81.0,3.2438,1.2494,CUMPLE,SIN_CAMBIO,
+00696.png,R3,320,241,3,320,241,0,136.0816,120.4694,99.8367,137.0,120.0,100.0,1.2306,1.1568,CUMPLE,SIN_CAMBIO,
+00696.png,R4,479,294,3,479,294,0,69.5306,91.6531,111.6327,70.0,92.0,112.0,2.8116,1.4868,CUMPLE,SIN_CAMBIO,
+00696.png,R5,340,341,3,340,341,0,84.2449,75.2653,66.5102,85.0,75.0,65.0,3.7865,1.6918,CUMPLE,SIN_CAMBIO,
+00696.png,R6,367,234,3,367,204,1,111.7755,111.5102,111.4082,112.0,112.0,112.0,1.4225,1.0478,CUMPLE,PROVISIONAL,"Cambio de cara de la mesa; interpretar como region clara lateral, no como superficie superior."

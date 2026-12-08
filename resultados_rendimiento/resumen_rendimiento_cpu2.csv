@@ -1,0 +1,3 @@
+﻿tipo,imagenes,repeticiones_por_imagen,mediciones,promedio_zero_dce_ms,promedio_correccion_y_simulacion_ms,promedio_total_ms,rendimiento_estimado_imagenes_s,rss_final_promedio_mb,cpu_proceso_correccion_promedio_pct
+protanopia,15,3,45,42.278,176.503,218.781,4.571,286.3,193.23
+deuteranopia,15,3,45,42.278,174.649,216.927,4.61,286.36,111.04

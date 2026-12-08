@@ -1,0 +1,7 @@
+﻿imagen,region,x,y,radio,origen_x,origen_y,modificada,media_r,media_g,media_b,mediana_r,mediana_g,mediana_b,desv_rgb_promedio,deltae_interno_medio,estado,validacion_visual,observaciones
+00751.png,R1,64,31,3,65,29,1,176.449,93.1224,64.2245,179.0,92.0,63.0,9.4162,2.2309,CUMPLE,PROVISIONAL,Banderin pequeno; comprobar que el parche no incluya fondo.
+00751.png,R2,144,30,3,145,29,1,153.4286,147.6735,59.4082,156.0,151.0,57.0,10.9742,2.2782,CUMPLE,PROVISIONAL,Banderin pequeno; comprobar que el parche no incluya fondo.
+00751.png,R3,319,160,3,319,160,0,103.4286,106.2245,100.4898,112.0,111.0,102.0,13.8992,7.6693,CUMPLE,SIN_CAMBIO,
+00751.png,R4,176,272,3,176,272,0,38.7551,69.2857,51.9592,38.0,70.0,52.0,1.359,0.781,CUMPLE,SIN_CAMBIO,
+00751.png,R5,376,336,3,376,336,0,94.7347,90.0816,73.9184,95.0,90.0,74.0,0.8194,0.6501,CUMPLE,SIN_CAMBIO,
+00751.png,R6,464,144,3,464,144,0,146.5714,142.6327,126.3673,150.0,144.0,127.0,7.9568,2.9524,CUMPLE,SIN_CAMBIO,

@@ -1,0 +1,11 @@
+﻿imagen,region,x_original,y_original,x_final,y_final,observaciones
+00768.png,R5,158,113,160,114,
+00768.png,R6,470,112,449,130,
+00769.png,R5,330,165,320,172,
+00708.png,R6,190,196,195,192,
+00718.png,R1,365,163,340,170,Cercana al contorno del automovil.
+00718.png,R3,91,191,101,219,Verificar interpretacion como carroceria amarilla.
+00696.png,R6,367,204,367,234,"Cambio de cara de la mesa; interpretar como region clara lateral, no como superficie superior."
+00751.png,R1,65,29,64,31,Banderin pequeno; comprobar que el parche no incluya fondo.
+00751.png,R2,145,29,144,30,Banderin pequeno; comprobar que el parche no incluya fondo.
+00760.png,R6,97,177,112,188,Zona de red y estructuras; interpretar con cautela.

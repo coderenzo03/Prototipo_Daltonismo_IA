@@ -1,0 +1,11 @@
+tipo,alfa_max,tau,delta_e_referencia,delta_e_corregida,cambio_delta_e,porcentaje_recorte
+protanopia,0.0,0.25,13.2454,13.2454,0.0,0.0
+protanopia,0.2,0.25,13.2454,13.2638,0.0184,8.8485
+protanopia,0.4,0.25,13.2454,13.2351,-0.0103,8.8872
+protanopia,0.6,0.25,13.2454,13.2142,-0.0312,8.9394
+protanopia,0.8,0.25,13.2454,13.1786,-0.0668,9.021
+deuteranopia,0.0,0.25,13.2379,13.2379,0.0,0.0
+deuteranopia,0.2,0.25,13.2379,13.1677,-0.0702,36.1856
+deuteranopia,0.4,0.25,13.2379,13.1283,-0.1095,37.8699
+deuteranopia,0.6,0.25,13.2379,13.1012,-0.1366,40.2715
+deuteranopia,0.8,0.25,13.2379,13.0419,-0.1959,42.7845

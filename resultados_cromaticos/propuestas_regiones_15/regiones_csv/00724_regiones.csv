@@ -1,0 +1,7 @@
+region,x,y,radio,categoria,variabilidad,mediana_r,mediana_g,mediana_b,origen
+R1,72,152,3,grisaceo,3.6163,52.0,68.0,69.0,propuesta_automatica
+R2,512,264,3,verdoso,6.5813,48.0,71.0,61.0,propuesta_automatica
+R3,256,40,3,mixto,16.0444,158.0,139.0,127.0,propuesta_automatica
+R4,496,120,3,amarillento,22.5819,79.0,85.0,60.0,propuesta_automatica
+R5,192,240,3,grisaceo,6.8289,26.0,28.0,29.0,propuesta_automatica
+R6,88,88,3,grisaceo,7.2912,111.0,111.0,119.0,propuesta_automatica

@@ -1,0 +1,7 @@
+﻿tipo,contraste,n_escenas,diferencia_media,diferencia_mediana,escenas_positivas,escenas_negativas,estadistico_wilcoxon,p_unilateral,p_holm,significativo_0_05
+protanopia,R>A,15,15.270391,15.582514,15,0,120.0,3.052e-05,0.00018311,SI
+protanopia,C>A,15,13.752024,12.857623,15,0,120.0,3.052e-05,0.00018311,SI
+protanopia,C>B,15,11.961908,11.143029,15,0,120.0,3.052e-05,0.00018311,SI
+deuteranopia,R>A,15,16.414199,16.912016,15,0,120.0,3.052e-05,0.00018311,SI
+deuteranopia,C>A,15,13.792013,13.794314,15,0,120.0,3.052e-05,0.00018311,SI
+deuteranopia,C>B,15,12.127436,11.658697,15,0,120.0,3.052e-05,0.00018311,SI

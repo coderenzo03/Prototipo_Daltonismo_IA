@@ -1,0 +1,7 @@
+﻿imagen,region,x,y,radio,origen_x,origen_y,modificada,media_r,media_g,media_b,mediana_r,mediana_g,mediana_b,desv_rgb_promedio,deltae_interno_medio,estado,validacion_visual,observaciones
+00718.png,R1,340,170,3,365,163,1,0.1224,41.2449,87.8571,0.0,41.0,87.0,1.755,0.7179,CUMPLE,PROVISIONAL,Cercana al contorno del automovil.
+00718.png,R2,528,32,3,528,32,0,203.6122,188.8163,160.9592,203.0,188.0,160.0,3.1077,1.2612,CUMPLE,SIN_CAMBIO,
+00718.png,R3,101,219,3,91,191,1,83.0612,78.3469,50.8776,82.0,78.0,51.0,2.3173,0.9709,CUMPLE,PROVISIONAL,Verificar interpretacion como carroceria amarilla.
+00718.png,R4,200,112,3,200,112,0,111.1633,98.4286,89.8776,112.0,99.0,90.0,2.4858,1.2175,CUMPLE,SIN_CAMBIO,
+00718.png,R5,536,248,3,536,248,0,46.898,60.4694,37.8367,45.0,60.0,37.0,8.8207,4.1416,CUMPLE,SIN_CAMBIO,
+00718.png,R6,343,209,3,343,209,0,52.1224,57.6122,66.1633,52.0,58.0,66.0,3.0457,1.2248,CUMPLE,SIN_CAMBIO,

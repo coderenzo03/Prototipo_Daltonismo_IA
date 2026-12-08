@@ -1,0 +1,7 @@
+region,x,y,radio,categoria,variabilidad,mediana_r,mediana_g,mediana_b,origen
+R1,496,80,3,azulado,3.2458,58.0,109.0,132.0,propuesta_automatica
+R2,80,80,3,rojizo,3.7014,122.0,99.0,50.0,propuesta_automatica
+R3,384,344,3,grisaceo,1.6092,30.0,39.0,51.0,propuesta_automatica
+R4,272,176,3,mixto,14.3979,192.0,236.0,255.0,propuesta_automatica
+R5,312,136,3,amarillento,9.5986,67.0,61.0,37.0,propuesta_automatica
+R6,152,104,3,azulado,19.0589,137.0,151.0,171.0,propuesta_automatica

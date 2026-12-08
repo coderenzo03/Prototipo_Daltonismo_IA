@@ -1,0 +1,13 @@
+imagen,tipo,matriz,metodo,pares,promedio_antes,promedio_despues,cambio_promedio,pares_aumentan,pares_disminuyen,pares_iguales
+00756.png,protanopia,original,media,15,7.4259,7.2041,-0.2219,7,8,0
+00756.png,protanopia,original,mediana,15,8.5732,7.9521,-0.6211,5,10,0
+00756.png,protanopia,redistribucion_simple,media,15,7.4259,7.1879,-0.2381,6,9,0
+00756.png,protanopia,redistribucion_simple,mediana,15,8.5732,8.0118,-0.5613,5,10,0
+00756.png,protanopia,redistribucion_suave,media,15,7.4259,7.313,-0.1129,6,9,0
+00756.png,protanopia,redistribucion_suave,mediana,15,8.5732,8.1717,-0.4014,6,9,0
+00756.png,deuteranopia,original,media,15,7.8365,7.9627,0.1263,10,5,0
+00756.png,deuteranopia,original,mediana,15,8.9028,9.2307,0.3279,5,0,10
+00756.png,deuteranopia,redistribucion_simple,media,15,7.8365,7.9282,0.0917,10,5,0
+00756.png,deuteranopia,redistribucion_simple,mediana,15,8.9028,9.0627,0.1599,7,2,6
+00756.png,deuteranopia,redistribucion_suave,media,15,7.8365,7.885,0.0485,10,5,0
+00756.png,deuteranopia,redistribucion_suave,mediana,15,8.9028,9.04,0.1372,5,0,10

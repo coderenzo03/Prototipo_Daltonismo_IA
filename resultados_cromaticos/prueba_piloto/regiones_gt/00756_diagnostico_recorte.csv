@@ -1,0 +1,7 @@
+imagen,tipo,matriz,pixeles_recortados_pct,canal_r_pct,canal_g_pct,canal_b_pct,r_debajo_pct,g_debajo_pct,b_debajo_pct,r_encima_pct,g_encima_pct,b_encima_pct
+00756.png,protanopia,original,9.021,0.0,0.1006,8.9205,0.0,0.1006,8.9205,0.0,0.0,0.0
+00756.png,protanopia,redistribucion_simple,8.9512,0.0,0.0,8.9512,0.0,0.0,8.9512,0.0,0.0,0.0
+00756.png,protanopia,redistribucion_suave,8.8085,0.0,0.0,8.8085,0.0,0.0,8.8085,0.0,0.0,0.0
+00756.png,deuteranopia,original,42.7845,41.9684,0.0,0.8161,41.9684,0.0,0.8161,0.0,0.0,0.0
+00756.png,deuteranopia,redistribucion_simple,0.8944,0.0947,0.0,0.7997,0.0947,0.0,0.7997,0.0,0.0,0.0
+00756.png,deuteranopia,redistribucion_suave,0.891,0.0947,0.0,0.7963,0.0947,0.0,0.7963,0.0,0.0,0.0
