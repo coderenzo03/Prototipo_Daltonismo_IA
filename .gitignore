@@ -3,12 +3,13 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+.vscode/
+.git/
+estructura_proyecto.txt
+*.zip
 *.pth
 dataset_lol_v2/
 Zero-DCE/
 Zero-DCE_extension/
+.env.*
 .vscode/
-*.png
-*.jpg
-*.jpeg
-*.pdf

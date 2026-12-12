@@ -1,0 +1,23 @@
+EVALUACION FINAL R/A/B/C - 15 ESCENAS
+Delta E00 es una medida computacional bajo simulacion; no prueba percepcion humana.
+Convencional: matriz original y alfa fijo 0.8. Adaptativa: alfa variable y matrices seleccionadas.
+
+PROTANOPIA
+  R: media Delta E00 = 19.265725; mediana = 19.477746
+  A: media Delta E00 = 3.995334; mediana = 3.522033
+  B: media Delta E00 = 5.785449; mediana = 5.236627
+  C: media Delta E00 = 17.747357; mediana = 15.851239
+  R>A: diferencia media=+15.270391; p=3.052e-05; p Holm=0.00018311; significativo=SI
+  C>A: diferencia media=+13.752024; p=3.052e-05; p Holm=0.00018311; significativo=SI
+  C>B: diferencia media=+11.961908; p=3.052e-05; p Holm=0.00018311; significativo=SI
+
+DEUTERANOPIA
+  R: media Delta E00 = 20.968296; mediana = 21.459862
+  A: media Delta E00 = 4.554097; mediana = 4.557655
+  B: media Delta E00 = 6.218674; mediana = 6.101706
+  C: media Delta E00 = 18.346110; mediana = 16.310112
+  R>A: diferencia media=+16.414199; p=3.052e-05; p Holm=0.00018311; significativo=SI
+  C>A: diferencia media=+13.792013; p=3.052e-05; p Holm=0.00018311; significativo=SI
+  C>B: diferencia media=+12.127436; p=3.052e-05; p Holm=0.00018311; significativo=SI
+
+IMPORTANTE: no interpretar una separacion cromatica mayor como prueba directa de mejor vision.

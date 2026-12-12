@@ -1,0 +1,53 @@
+﻿ANALISIS FINAL DE MATRICES CROMATICAS - 15 IMAGENES
+=================================================================
+Fuente: CSV originales de evaluacion_matrices_15
+Unidad: diferencia de color CIEDE2000 (DeltaE00) bajo simulacion.
+Cambio = DeltaE corregida - DeltaE de referencia.
+Un cambio positivo NO demuestra mejora perceptual humana.
+El recorte RGB es porcentaje de pixeles fuera de rango antes de limitar.
+Los 15 pares por imagen no son observaciones independientes.
+
+RESUMEN POR TIPO Y MATRIZ
+-----------------------------------------------------------------
+protanopia   | original                 | media=-0.2754 | imagenes +/-=7/8 | recorte medio=6.84% | peor par=-13.1891
+protanopia   | redistribucion_simple    | media=-0.2365 | imagenes +/-=7/8 | recorte medio=5.58% | peor par=-13.3127
+protanopia   | redistribucion_suave     | media=-0.1688 | imagenes +/-=7/8 | recorte medio=5.47% | peor par=-9.2654
+deuteranopia | original                 | media=+0.1732 | imagenes +/-=12/3 | recorte medio=17.63% | peor par=-2.3527
+deuteranopia | redistribucion_simple    | media=+0.1022 | imagenes +/-=11/4 | recorte medio=5.50% | peor par=-1.3259
+deuteranopia | redistribucion_suave     | media=+0.0721 | imagenes +/-=11/4 | recorte medio=5.33% | peor par=-0.7099
+
+DIEZ PARES CON MAYOR REDUCCION DE DELTAE00
+-----------------------------------------------------------------
+00708.png | protanopia   | redistribucion_simple    | R1-R6 | -13.3127
+00751.png | protanopia   | original                 | R1-R6 | -13.1891
+00708.png | protanopia   | redistribucion_simple    | R5-R6 | -12.6180
+00708.png | protanopia   | original                 | R1-R6 | -12.2404
+00708.png | protanopia   | original                 | R5-R6 | -11.6236
+00708.png | protanopia   | redistribucion_simple    | R2-R6 | -11.4483
+00708.png | protanopia   | original                 | R2-R6 | -10.9898
+00751.png | protanopia   | redistribucion_simple    | R1-R6 | -10.8315
+00777.png | protanopia   | original                 | R1-R4 | -9.3587
+00708.png | protanopia   | redistribucion_simple    | R3-R6 | -9.2888
+
+DIEZ REGIONES CON MAYOR SUMA DE PERDIDAS
+-----------------------------------------------------------------
+00708.png | protanopia   | redistribucion_simple    | R6 | suma=54.464 | pares=5
+00708.png | protanopia   | original                 | R6 | suma=50.347 | pares=5
+00708.png | protanopia   | redistribucion_suave     | R6 | suma=29.702 | pares=5
+00777.png | protanopia   | original                 | R1 | suma=18.457 | pares=3
+00708.png | protanopia   | redistribucion_simple    | R1 | suma=16.972 | pares=4
+00777.png | protanopia   | original                 | R4 | suma=16.763 | pares=4
+00708.png | protanopia   | original                 | R1 | suma=15.666 | pares=5
+00751.png | protanopia   | original                 | R1 | suma=15.407 | pares=2
+00777.png | protanopia   | redistribucion_simple    | R4 | suma=15.208 | pares=4
+00777.png | protanopia   | redistribucion_simple    | R1 | suma=14.623 | pares=2
+
+INTERPRETACION Y LIMITACIONES
+-----------------------------------------------------------------
+1. La mayor separacion promedio no garantiza que todos los pares mejoren.
+2. Las regiones con perdidas no son necesariamente regiones mal elegidas.
+3. Las regiones no fueron clasificadas aqui como pares de confusion rojo-verde.
+4. El porcentaje de recorte no equivale a calidad visual subjetiva.
+5. No se aplican pruebas de significancia a pares dependientes.
+6. No seleccionar una matriz definitiva solo por el promedio de DeltaE00.
+7. Falta inspeccion visual y, para afirmaciones perceptuales, validacion humana.
